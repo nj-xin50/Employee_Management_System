@@ -127,7 +127,7 @@
     <ClCompile Include="employee.cpp" />
     <ClCompile Include="manager.cpp" />
     <ClCompile Include="WorkerManager.cpp" />
-    <ClCompile Include="职工管理系统.cpp" />
+    <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="boss.h" />

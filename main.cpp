@@ -70,6 +70,7 @@ int main() {
 			break;
 		default:
 			system("cls");
+			system("cls");
 			break;
 		}
 	}
